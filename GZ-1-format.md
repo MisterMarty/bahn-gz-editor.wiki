@@ -18,13 +18,13 @@
 # Flags
 | Flag                    | Binary            | Hex    | Description                              |
 |-------------------------|------------------:|-------:|------------------------------------------|
-| Smoke                   | 00000000 00000001 | 0x0001 | Element emits smoke (exclusive to Steam) |
-| Steam                   | 00000000 00000010 | 0x0002 | Element emits steam (exclusive to Smoke) |
-| Clock                   | 00000000 00000100 | 0x0004 | Element contains a clock                 |
-| Cursor info available   | 00000000 00001000 | 0x0008 | Element contains custom cursor info      |
-| Driveway info available | 00000000 00010000 | 0x0010 | Element contains custom driveway info    |
-| Colormap info available | 00000000 00100000 | 0x0020 | Element contains custom colormap info    |
-| 24BPP                   | 00100000 00000000 | 0x0200 | Encoded in new color format (required)   |
+| Smoke                   | 0000000000000001 | 0x0001 | Element emits smoke (exclusive to Steam) |
+| Steam                   | 0000000000000010 | 0x0002 | Element emits steam (exclusive to Smoke) |
+| Clock                   | 0000000000000100 | 0x0004 | Element contains a clock                 |
+| Cursor info available   | 0000000000001000 | 0x0008 | Element contains custom cursor info      |
+| Driveway info available | 0000000000010000 | 0x0010 | Element contains custom driveway info    |
+| Colormap info available | 0000000000100000 | 0x0020 | Element contains custom colormap info    |
+| 24BPP                   | 0010000000000000 | 0x0200 | Encoded in new color format (required)   |
 
 Example of a flag combination: 00100000 00110010
 This means, the element emits steam and contains custom driveway- and colormap info. The 24BPP flag must always be set.
